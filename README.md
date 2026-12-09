@@ -1,6 +1,6 @@
 # Hx2Dx-Arena
 
-# Medical Arena — clinical case simulation with images
+# Medical Arena 
 
 An LLM **doctor** interviews a simulated **patient**, orders investigations and reads the returned images, then commits to a diagnosis. The cases come from NEJM case reports: one Markdown report plus its figures and tables. Five roles are played by LLMs:
 
