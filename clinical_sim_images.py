@@ -52,7 +52,7 @@ REGISTRY_FILENAME = "findings_registry.json"
 DIAGNOSIS_FILENAME = "true_diagnosis.json"
 
 MAX_TURNS = 50
-PATIENT_WORD_CAP = 20  #taglio duro delle risposte del paziente
+PATIENT_WORD_CAP = 50  #taglio duro delle risposte del paziente
 REQUEST_DELAY = 1.0  #pausa tra chiamate e base del backoff
 TIMEOUT = 90
 MAX_TOKENS = 8000
